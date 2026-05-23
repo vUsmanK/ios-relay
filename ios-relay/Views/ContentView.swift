@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct ContentView: View {
-    @StateObject var wsService = WebSocketService()
+    @StateObject var wsService = WebSocketService(serverURL: "ws://192.168.1.3:8080")
 
     var body: some View {
         ZStack {
